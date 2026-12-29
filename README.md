@@ -7,10 +7,10 @@ Independent researcher in computational linguistics, formal grammars, and histor
   - **Companion Study (Zenodo DOI):** [10.5281/zenodo.25721567](https://doi.org)
 
 ### Research Focus
-**Deterministic Slot Morphology:**: Testing positional character constraints ([Prefix | Mantle | Gallows | Core | Tally | Suffix]) without speculative semantic assumptions.
-**Currier Language A & B Audits:**: Measuring structural rule coverage and folio-level shifts across IVTFF/EVA corpora (ZL3b-n.txt).
-**Reproducible Negative Controls:**: Benchmarking manuscript token acceptance against seeded 1,000-trial intra-word character shuffles and SHA-256 run manifests.
+- **Deterministic Slot Morphology:**: Testing positional character constraints ([Prefix | Mantle | Gallows | Core | Tally | Suffix]) without speculative semantic assumptions.
+- **Currier Language A & B Audits:**: Measuring structural rule coverage and folio-level shifts across IVTFF/EVA corpora (ZL3b-n.txt).
+- **Reproducible Negative Controls:**: Benchmarking manuscript token acceptance against seeded 1,000-trial intra-word character shuffles and SHA-256 run manifests.
 
 ### Connect & Identifiers
 - **ORCID:** [0009-0009-2218-6583](https://orcid.org)
-**Contact:** ef.ll.development@gmail.com
+- **Contact:** ef.ll.development@gmail.com
